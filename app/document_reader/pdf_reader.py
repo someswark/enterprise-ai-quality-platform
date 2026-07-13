@@ -1,0 +1,19 @@
+import fitz
+
+from .base_reader import BaseDocumentReader
+
+
+class PDFReader(BaseDocumentReader):
+
+    def read(self, file_path: str) -> str:
+
+        document = fitz.open(file_path)
+
+        pages = []
+
+        for page in document:
+            pages.append(page.get_text())
+
+        document.close()
+
+        return "\n".join(pages)
