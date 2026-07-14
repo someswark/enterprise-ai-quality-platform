@@ -11,11 +11,7 @@ class SemanticSimilarity:
 
         return " ".join(text.split())
 
-    def score(
-        self,
-        expected: str,
-        actual: str
-    ) -> float:
+    def score(self, expected: str, actual: str) -> float:
 
         expected = self.normalize(expected)
 

@@ -44,8 +44,6 @@ class EvaluationTestCase(BaseModel):
 
     difficulty: Difficulty = Difficulty.EASY
 
-    evaluation_method: EvaluationMethod = (
-        EvaluationMethod.SEMANTIC_SIMILARITY
-    )
+    evaluation_method: EvaluationMethod = EvaluationMethod.SEMANTIC_SIMILARITY
 
     weight: float = Field(default=1.0, ge=0.0, le=10.0)

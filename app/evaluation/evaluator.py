@@ -1,11 +1,6 @@
-from app.models.evaluation_models import (
-    EvaluationResult,
-    TestStatus
-)
+from app.models.evaluation_models import EvaluationResult, TestStatus
 
-from app.evaluation.semantic_similarity import (
-    SemanticSimilarity
-)
+from app.evaluation.semantic_similarity import SemanticSimilarity
 
 
 class Evaluator:
@@ -14,39 +9,22 @@ class Evaluator:
 
         self.similarity = SemanticSimilarity()
 
-    def evaluate(
-        self,
-        testcase,
-        answer: str
-    ) -> EvaluationResult:
+    def evaluate(self, testcase, answer: str) -> EvaluationResult:
 
-        score = self.similarity.score(
-            testcase.expected_answer,
-            answer
-        )
+        score = self.similarity.score(testcase.expected_answer, answer)
 
-        status = (
-            TestStatus.PASS
-            if score >= 1.0
-            else TestStatus.FAIL
-        )
+        status = TestStatus.PASS if score >= 1.0 else TestStatus.FAIL
 
         return EvaluationResult(
-
             testcase_id=testcase.id,
-
             question=testcase.question,
-
             expected=testcase.expected_answer,
-
             actual=answer,
-
             score=score,
-
             status=status,
-
-            reason="Exact semantic match"
-            if status == TestStatus.PASS
-            else "Answer mismatch"
-
+            reason=(
+                "Exact semantic match"
+                if status == TestStatus.PASS
+                else "Answer mismatch"
+            ),
         )

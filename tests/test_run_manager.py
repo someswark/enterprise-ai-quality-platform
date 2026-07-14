@@ -7,10 +7,7 @@ def test_create_run():
 
     manager = RunManager()
 
-    run = manager.create_run(
-        "employee_policy.pdf",
-        KnowledgeModel()
-    )
+    run = manager.create_run("employee_policy.pdf", KnowledgeModel())
 
     assert run.document_name == "employee_policy.pdf"
 

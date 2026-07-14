@@ -17,7 +17,7 @@ class FactExtractor:
         r"(.+?)\s+equals\s+(.+)",
     ]
 
-    def extract(self, text: str) -> list[Fact]:
+    def extract(self,text: str,section_name: str,page_number: int,document_name: str,):
 
         facts = []
 
@@ -34,14 +34,19 @@ class FactExtractor:
 
                 if match:
 
-                    facts.append(
-                        Fact(
-                            subject=match.group(1).strip(),
-                            predicate="is",
-                            value=match.group(2).strip(),
+                   
+                    if match:
+                        facts.append(
+                            Fact(
+                                subject=match.group(1).strip(),
+                                predicate="is",
+                                value=match.group(2).strip(),
+                                source_section=section_name,
+                                page_number=page_number,
+                                document_name=document_name,
+                            )
                         )
-                    )
 
-                    break
+                        break
 
         return facts

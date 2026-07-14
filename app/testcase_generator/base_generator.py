@@ -1,10 +1,15 @@
 from abc import ABC, abstractmethod
 
-from app.models.testcase_models import TestCase
+from app.models.knowledge_models import KnowledgeModel
+from app.models.testcase_models import EvaluationTestCase
 
 
-class BaseTestGenerator(ABC):
+class BaseGenerator(ABC):
 
     @abstractmethod
-    def generate(self, knowledge_model) -> list[TestCase]:
-        pass
+    def generate(
+        self,
+        knowledge_model: KnowledgeModel,
+    ) -> list[EvaluationTestCase]:
+        """Generate evaluation test cases."""
+        raise NotImplementedError

@@ -9,8 +9,4 @@ class DOCXReader(BaseDocumentReader):
 
         doc = Document(file_path)
 
-        return "\n".join(
-            para.text
-            for para in doc.paragraphs
-            if para.text.strip()
-        )
+        return "\n".join(para.text for para in doc.paragraphs if para.text.strip())

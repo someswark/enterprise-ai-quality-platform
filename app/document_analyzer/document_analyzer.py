@@ -29,7 +29,7 @@ class DocumentAnalyzer:
                             id=str(uuid.uuid4()),
                             title=current_title,
                             content="\n".join(current_content),
-                            page_number=1
+                            page_number=1,
                         )
                     )
 
@@ -46,11 +46,8 @@ class DocumentAnalyzer:
                     id=str(uuid.uuid4()),
                     title=current_title,
                     content="\n".join(current_content),
-                    page_number=1
+                    page_number=1,
                 )
             )
 
-        return Document(
-            filename=filename,
-            sections=sections
-        )
+        return Document(filename=filename, sections=sections)

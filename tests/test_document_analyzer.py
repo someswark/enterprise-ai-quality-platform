@@ -1,6 +1,4 @@
-from app.document_analyzer.document_analyzer import (
-    DocumentAnalyzer
-)
+from app.document_analyzer.document_analyzer import DocumentAnalyzer
 
 
 def test_document_analyzer():
@@ -18,10 +16,7 @@ Manager approval required.
 
     analyzer = DocumentAnalyzer()
 
-    document = analyzer.analyze(
-        "policy.pdf",
-        sample
-    )
+    document = analyzer.analyze("policy.pdf", sample)
 
     assert len(document.sections) == 2
 
