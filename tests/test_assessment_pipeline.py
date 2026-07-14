@@ -1,4 +1,6 @@
+#from app.pipeline.assessment_pipeline import AssessmentPipeline
 from app.pipeline.assessment_pipeline import AssessmentPipeline
+from app.ingestion.readers.factory import DocumentReaderFactory
 
 
 def test_pipeline():
@@ -14,3 +16,4 @@ def test_pipeline():
     assert result["strategy"] is not None
 
     assert result["tests"] is not None
+    

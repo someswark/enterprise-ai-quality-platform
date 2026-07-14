@@ -1,4 +1,5 @@
-from app.document_reader.factory import DocumentReaderFactory
+#from app.document_reader.factory import DocumentReaderFactory
+from app.ingestion.readers.factory import DocumentReaderFactory
 from app.document_analyzer.document_analyzer import DocumentAnalyzer
 from app.knowledge.knowledge_extractor import KnowledgeExtractor
 from app.strategy_engine.strategy_engine import StrategyEngine

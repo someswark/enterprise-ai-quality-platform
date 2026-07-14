@@ -3,6 +3,13 @@ from app.template_engine.template_repository import (
 )
 from app.models.question_models import GeneratedQuestion
 
+from app.models.question_models import GeneratedQuestion
+from app.template_engine.grounding_templates import (
+    GROUNDING_TEMPLATES,
+)
+
+
+
 
 class TemplateEngine:
 
@@ -36,10 +43,37 @@ class TemplateEngine:
             difficulty=template.difficulty,
             category=template.category,
             reference=fact.subject,
+            )
         )
-)
-            
-            
-            
+      
+        return questions
+   
+   
+   
+    def generate_grounding_questions(self, fact):
+
+        questions = []
+
+        for template in GROUNDING_TEMPLATES:
+
+            questions.append(
+
+                GeneratedQuestion(
+
+                    question=template.format(
+                        subject=fact.subject
+                    ),
+
+                    expected_answer=fact.source_section,
+
+                    difficulty="Easy",
+
+                    category="Grounding",
+
+                    reference=fact.source_section,
+
+                )
+
+            )
 
         return questions

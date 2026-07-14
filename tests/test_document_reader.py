@@ -1,4 +1,5 @@
-from app.document_reader.factory import DocumentReaderFactory
+#from app.document_reader.factory import DocumentReaderFactory
+from app.ingestion.readers.factory import DocumentReaderFactory
 
 
 def test_pdf_reader():

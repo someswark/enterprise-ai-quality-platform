@@ -1,4 +1,5 @@
 from app.testcase_generator.accuracy_generator import AccuracyGenerator
+from app.testcase_generator.grounding_generator import GroundingGenerator
 
 
 class GeneratorRegistry:
@@ -10,6 +11,7 @@ class GeneratorRegistry:
 
         self._generators = [
             AccuracyGenerator(),
+            GroundingGenerator(),
         ]
 
     def get_generators(self):

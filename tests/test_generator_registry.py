@@ -1,6 +1,4 @@
-from app.testcase_generator.generator_registry import (
-    GeneratorRegistry
-)
+from app.testcase_generator.generator_registry import GeneratorRegistry
 
 
 def test_registry():
@@ -9,6 +7,8 @@ def test_registry():
 
     generators = registry.get_generators()
 
-    assert len(generators) == 1
+    assert len(generators) == 2
 
     assert generators[0].__class__.__name__ == "AccuracyGenerator"
+
+    assert generators[1].__class__.__name__ == "GroundingGenerator"
