@@ -10,3 +10,11 @@ def test_generate_testcases():
     )
 
     assert result is not None
+
+    assert result["document"] is not None
+
+    assert result["knowledge"] is not None
+
+    assert result["strategy"] is not None
+
+    assert result["tests"] is not None
