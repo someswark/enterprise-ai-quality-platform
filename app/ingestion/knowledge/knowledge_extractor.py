@@ -1,5 +1,5 @@
 from app.models.knowledge_models import KnowledgeModel
-from app.knowledge.fact_extractor import FactExtractor
+from app.ingestion.knowledge.fact_extractor import FactExtractor
 
 
 class KnowledgeExtractor:

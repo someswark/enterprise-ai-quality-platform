@@ -1,4 +1,4 @@
-from app.document_analyzer.document_analyzer import DocumentAnalyzer
+from app.ingestion.analyzers.document_analyzer import DocumentAnalyzer
 
 
 def test_document_analyzer():

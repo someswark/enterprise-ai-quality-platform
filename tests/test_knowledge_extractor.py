@@ -1,5 +1,5 @@
-from app.document_analyzer.document_analyzer import DocumentAnalyzer
-from app.knowledge.knowledge_extractor import KnowledgeExtractor
+from app.ingestion.analyzers.document_analyzer import DocumentAnalyzer
+from app.ingestion.knowledge.knowledge_extractor import KnowledgeExtractor
 
 
 def test_fact_extraction():

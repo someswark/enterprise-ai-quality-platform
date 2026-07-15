@@ -1,4 +1,4 @@
-from app.knowledge.fact_extractor import FactExtractor
+from app.ingestion.knowledge.fact_extractor import FactExtractor
 
 
 def test_fact_extraction():
