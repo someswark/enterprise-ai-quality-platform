@@ -1,10 +1,10 @@
-from app.template_engine.template_repository import (
+from app.templates.template_repository import (
     TemplateRepository
 )
 from app.models.question_models import GeneratedQuestion
 
 from app.models.question_models import GeneratedQuestion
-from app.template_engine.grounding_templates import (
+from app.templates.grounding_templates import (
     GROUNDING_TEMPLATES,
 )
 

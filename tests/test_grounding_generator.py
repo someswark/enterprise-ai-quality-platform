@@ -1,5 +1,5 @@
 from app.models.knowledge_models import Fact, KnowledgeModel
-from app.testcase_generator.grounding_generator import GroundingGenerator
+from app.generator.grounding_generator import GroundingGenerator
 
 
 def test_grounding_generator():

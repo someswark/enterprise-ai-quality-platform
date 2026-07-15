@@ -1,4 +1,4 @@
-from app.testcase_generator.generator_registry import GeneratorRegistry
+from app.generator.generator_registry import GeneratorRegistry
 
 
 def test_registry():

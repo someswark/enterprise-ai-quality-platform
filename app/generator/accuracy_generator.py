@@ -1,6 +1,6 @@
-from app.template_engine.template_engine import TemplateEngine
-from app.testcase_generator.testcase_builder import TestCaseBuilder
-from app.testcase_generator.base_generator import BaseGenerator
+from app.templates.template_engine import TemplateEngine
+from app.builders.testcase_builder import TestCaseBuilder
+from app.generator.base_generator import BaseGenerator
 
 
 

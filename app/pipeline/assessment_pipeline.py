@@ -4,8 +4,8 @@ from app.ingestion.analyzers.document_analyzer import DocumentAnalyzer
 #from app.knowledge.knowledge_extractor import KnowledgeExtractor
 from app.ingestion.knowledge.knowledge_extractor import KnowledgeExtractor
 from app.strategy_engine.strategy_engine import StrategyEngine
-from app.testcase_generator.accuracy_generator import AccuracyGenerator
-from app.testcase_generator.generator_registry import (
+from app.generator.accuracy_generator import AccuracyGenerator
+from app.generator.generator_registry import (
     GeneratorRegistry
 )
 

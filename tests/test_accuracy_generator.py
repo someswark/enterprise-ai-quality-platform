@@ -1,6 +1,6 @@
 from app.models.knowledge_models import KnowledgeModel, Fact
 
-from app.testcase_generator.accuracy_generator import AccuracyGenerator
+from app.generator.accuracy_generator import AccuracyGenerator
 
 
 def test_accuracy_generator():

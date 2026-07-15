@@ -1,5 +1,5 @@
 from app.models.knowledge_models import Fact
-from app.template_engine.template_engine import TemplateEngine
+from app.templates.template_engine import TemplateEngine
 
 
 def test_accuracy_templates():

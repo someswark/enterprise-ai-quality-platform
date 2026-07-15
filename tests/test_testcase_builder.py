@@ -1,5 +1,5 @@
 from app.models.question_models import GeneratedQuestion
-from app.testcase_generator.testcase_builder import TestCaseBuilder
+from app.builders.testcase_builder import TestCaseBuilder
 
 
 def test_builder():

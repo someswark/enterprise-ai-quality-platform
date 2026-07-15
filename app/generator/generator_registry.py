@@ -1,5 +1,5 @@
-from app.testcase_generator.accuracy_generator import AccuracyGenerator
-from app.testcase_generator.grounding_generator import GroundingGenerator
+from app.generator.accuracy_generator import AccuracyGenerator
+from app.generator.grounding_generator import GroundingGenerator
 
 
 class GeneratorRegistry:
