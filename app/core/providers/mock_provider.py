@@ -1,4 +1,4 @@
-from app.providers.base_provider import BaseProvider
+from app.core.providers.base_provider import BaseProvider
 
 
 class MockProvider(BaseProvider):

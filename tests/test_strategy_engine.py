@@ -3,7 +3,7 @@ from app.models.knowledge_models import (
     KnowledgeModel,
 )
 
-from app.strategy_engine.strategy_engine import (
+from app.core.strategy.strategy_engine import (
     StrategyEngine,
 )
 

@@ -1,4 +1,4 @@
-from app.evaluation.grounding_evaluator import (
+from app.core.evaluation.grounding_evaluator import (
     GroundingEvaluator,
 )
 

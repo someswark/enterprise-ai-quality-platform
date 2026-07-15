@@ -1,5 +1,5 @@
 from app.models.evaluation_models import EvaluationResult, TestStatus
-from app.evaluation.semantic_similarity import SemanticSimilarity
+from app.core.evaluation.semantic_similarity import SemanticSimilarity
 
 
 class Evaluator:

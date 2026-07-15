@@ -1,6 +1,6 @@
 import uuid
 
-from app.evaluation.evaluator import Evaluator
+from app.core.evaluation.evaluator import Evaluator
 
 from app.models.testcase_models import (
     EvaluationTestCase,
