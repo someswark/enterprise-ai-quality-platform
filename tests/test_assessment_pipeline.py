@@ -9,11 +9,13 @@ def test_pipeline():
 
     result = pipeline.run("sample_documents/sample.pdf")
 
-    assert result["document"] is not None
+    assert result is not None
 
-    assert result["knowledge"] is not None
+    assert result.document is not None
 
-    assert result["strategy"] is not None
+    assert result.knowledge is not None
 
-    assert result["tests"] is not None
+    assert result.strategy is not None
+
+    assert len(result.tests) > 0
     

@@ -23,4 +23,4 @@ class StrategyItem(BaseModel):
 
 
 class AssessmentStrategy(BaseModel):
-    items: list[StrategyItem]
+    items: list[StrategyItem]   

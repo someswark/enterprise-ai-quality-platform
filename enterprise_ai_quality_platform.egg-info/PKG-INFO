@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: enterprise-ai-quality-platform
+Version: 0.3.0
+Summary: Enterprise AI Quality Assessment Platform for evaluating RAG and LLM applications.
+Author: K Someswara Rao
+Keywords: AI,LLM,RAG,Testing,QA,Evaluation,GenAI
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic>=2.0
+Requires-Dist: streamlit
+Requires-Dist: pytest
+Requires-Dist: pandas
+Requires-Dist: pymupdf
+Requires-Dist: python-docx
+
+# Enterprise AI Quality Assessment Platform
+
+An enterprise-grade framework for evaluating Retrieval-Augmented Generation (RAG) and Large Language Model (LLM) applications.
+
+## Features
+
+- Document ingestion
+- Knowledge extraction
+- Test case generation
+- Accuracy evaluation
+- Grounding evaluation
+- Execution framework
+- Streamlit UI (In Progress)
+
+## Current Version
+
+0.3.0

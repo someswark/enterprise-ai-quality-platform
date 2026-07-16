@@ -1,3 +1,4 @@
+from app.models.assessment_models import AssessmentResult
 from app.ingestion.readers.factory import DocumentReaderFactory
 #from app.document_analyzer.document_analyzer import DocumentAnalyzer
 from app.ingestion.analyzers.document_analyzer import DocumentAnalyzer
@@ -37,9 +38,12 @@ class AssessmentPipeline:
                 generator.generate(knowledge)
             )
 
-        return {
-            "document": document,
-            "knowledge": knowledge,
-            "strategy": strategy,
-            "tests": tests
-        }
+        return AssessmentResult(
+            document=document,
+            knowledge=knowledge,
+            strategy=strategy,
+            tests=tests,
+        )
+        
+  
+        

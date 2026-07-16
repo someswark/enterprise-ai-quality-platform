@@ -1,24 +1,23 @@
-from pydantic import BaseModel
+from datetime import datetime
 
-from app.models.execution_models import ExecutionResult
-from app.models.evaluation_models import EvaluationResult
+from pydantic import BaseModel, Field
 
-
-class AssessmentSummary(BaseModel):
-
-    total_tests: int
-
-    passed: int
-
-    failed: int
-
-    accuracy_score: float
+from app.models.document_models import Document
+from app.models.knowledge_models import KnowledgeModel
+from app.models.strategy_models import AssessmentStrategy
+from app.models.testcase_models import EvaluationTestCase
 
 
 class AssessmentResult(BaseModel):
 
-    execution_results: list[ExecutionResult]
+    document: Document
 
-    evaluation_results: list[EvaluationResult]
+    knowledge: KnowledgeModel
 
-    summary: AssessmentSummary
+    strategy: AssessmentStrategy
+
+    tests: list[EvaluationTestCase]
+
+    generated_at: datetime = Field(default_factory=datetime.now)
+
+    processing_time_ms: float = 0
