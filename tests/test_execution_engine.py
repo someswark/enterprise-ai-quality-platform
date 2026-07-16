@@ -1,6 +1,7 @@
 from app.core.execution.execution_engine import ExecutionEngine
 
-from app.core.providers.mock_provider import MockProvider
+#from app.core.providers.mock_provider import MockProvider
+from app.providers.mock_provider import MockProvider
 
 from app.models.testcase_models import (
     EvaluationCategory,

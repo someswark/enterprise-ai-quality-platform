@@ -3,19 +3,31 @@ import streamlit as st
 
 def render_metrics(result):
 
-    c1, c2, c3 = st.columns(3)
+    total_categories = len(
+        {
+            tc.category.value
+            for tc in result.tests
+        }
+    )
 
-    c1.metric(
+    col1, col2, col3, col4 = st.columns(4)
+
+    col1.metric(
         "Facts",
         len(result.knowledge.facts),
     )
 
-    c2.metric(
+    col2.metric(
         "Generated Tests",
         len(result.tests),
     )
 
-    c3.metric(
+    col3.metric(
         "Strategies",
         len(result.strategy.items),
+    )
+
+    col4.metric(
+        "Categories",
+        total_categories,
     )
